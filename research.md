@@ -5,11 +5,10 @@ permalink: /research/
 description: "Research on microscopic traffic simulation, verification and validation, time-series foundation models, and robust machine learning by Korede R. Bishi."
 ---
 
-<main class="research-page-content">
-  <header class="page-header">
+
+  <header class="article-header">
     <h1>Research</h1>
-    <p><strong>Korede R. Bishi</strong> · Ph.D. Candidate, Computer Science · University of Georgia</p>
-    <p>Modeling, Simulation &amp; Analytics Lab (MSAL) · Advisor: <a href="https://openreview.net/profile?id=~John_A._Miller1">Dr. John A. Miller</a></p>
+    <p>Modeling, Simulation &amp; Analytics Lab (MSAL) · Advisor: <a href="https://www.computing.uga.edu/directory/people/john-miller">Dr. John A. Miller</a></p>
   </header>
 
   <section>
@@ -29,14 +28,12 @@ description: "Research on microscopic traffic simulation, verification and valid
   </section>
 
   <section>
-    <h2>AI-Assisted Simulation and Evaluation</h2>
-    <p>I am exploring how structured scenario specifications, formal validation, runtime checks, and reproducible experiment workflows can support the evaluation of AI-generated simulation artifacts. These are research directions, not claims of a deployed autonomous system.</p>
+    <h2>AI Engineering, Evaluation &amp; Verification</h2>
+    <p>My doctoral research explores agentic AI for scientific experimentation, with an emphasis on reliable computational systems, model evaluation, and scalable simulation.</p>
+    {% include candidacy-talk.html %}
   </section>
 
   <section>
     <h2>Publications and Software</h2>
     <p>See my <a href="/publications/">publication list</a>, <a href="https://scholar.google.com/citations?user=qY9Vpm4AAAAJ&amp;hl=en">Google Scholar profile</a>, and <a href="https://github.com/koredebishi">GitHub projects</a>.</p>
   </section>
-
-  <div class="page-footer"><p><a href="/">← Back to Homepage</a></p></div>
-</main>

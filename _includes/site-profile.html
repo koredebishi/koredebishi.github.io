@@ -1,0 +1,13 @@
+<aside class="profile-panel" aria-label="Korede Bishi's profile and contacts">
+  <a class="site-brand" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+  <img class="profile-photo" src="{{ site.avatar | relative_url }}" alt="Korede R. Bishi" width="200" height="200">
+  <p class="profile-position">Ph.D. Candidate in Computer Science<br><a href="{{ site.affiliation_link }}">{{ site.affiliation | escape }}</a></p>
+  <nav class="profile-links" aria-label="Professional profiles">
+    <a href="{{ site.cv_link | relative_url }}">Academic CV</a>
+    <a href="{{ site.github_link }}">GitHub</a>
+    <a href="{{ site.linkedin }}">LinkedIn</a>
+    <a href="{{ site.google_scholar }}">Google Scholar</a>
+    <a href="{{ site.orcid }}">ORCID</a>
+  </nav>
+  <p class="profile-email"><a href="mailto:{{ site.email }}">{{ site.email | escape }}</a></p>
+</aside>
