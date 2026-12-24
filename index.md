@@ -8,6 +8,7 @@ description: "Korede R. Bishi, a computer science Ph.D. candidate at the Univers
     <h1>Building and evaluating reliable computational systems.</h1>
     <p class="lead">I work at the intersection of machine learning, modeling and simulation, and data science. My research focuses on how computational models behave, fail and perform in real-world settings.</p>
     <p>I am part of the Modeling, Simulation &amp; Analytics Lab (MSAL), advised by <a href="https://openreview.net/profile?id=~John_A._Miller1">Dr. John A. Miller</a>.</p>
+    <p>Before my Ph.D., I spent approximately nine years in industry in logistics, distribution, and operations management. That experience shapes how I approach practical AI and data science problems. <a href="{{ '/about.html#professional-experience' | relative_url }}">Professional experience</a>.</p>
   </div>
 </div>
 
