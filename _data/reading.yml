@@ -6,6 +6,7 @@
   chapters: 10
   status: January priority · Not started
   notes: https://github.com/koredebishi/reading-notes/blob/main/books/ai-engineering.md
+  blurb: Building, evaluating and deploying applications on foundation models.
 - slug: build-a-reasoning-model
   group: AI engineering & LLMs
   title: Build a Reasoning Model (From Scratch)
@@ -14,6 +15,25 @@
   chapters: 8
   status: January priority · Not started
   notes: https://github.com/koredebishi/reading-notes/blob/main/books/build-a-reasoning-model.md
+  blurb: Inference-time scaling and reinforcement learning for LLM reasoning.
+- slug: programming-massively-parallel-processors
+  group: Scientific computing & numerical methods
+  title: Programming Massively Parallel Processors (4th ed.)
+  authors: Wen-mei W. Hwu, David B. Kirk & Izzat El Hajj
+  publisher: Morgan Kaufmann
+  chapters: 23
+  status: January priority · Not started
+  notes: https://github.com/koredebishi/reading-notes/blob/main/books/programming-massively-parallel-processors.md
+  blurb: CUDA programming patterns and GPU architecture.
+- slug: mathematics-for-machine-learning
+  group: Scientific computing & numerical methods
+  title: Mathematics for Machine Learning
+  authors: Marc Peter Deisenroth, A. Aldo Faisal & Cheng Soon Ong
+  publisher: Cambridge University Press
+  chapters: 12
+  status: January priority · Not started
+  notes: https://github.com/koredebishi/reading-notes/blob/main/books/mathematics-for-machine-learning.md
+  blurb: The linear algebra, calculus and probability behind ML.
 - slug: build-a-large-language-model
   title: Build a Large Language Model (From Scratch)
   authors: Sebastian Raschka
@@ -23,6 +43,7 @@
   cover_url: https://sebastianraschka.com/images/LLMs-from-scratch-images/cover.jpg?123
   group: AI engineering & LLMs
   status: Planned · Not started
+  blurb: Coding a GPT-style model from tokenizer to fine-tuning.
 - slug: practical-mlops
   group: AI engineering & LLMs
   title: 'Practical MLOps: Operationalizing Machine Learning Models'
@@ -31,22 +52,7 @@
   chapters: 12
   status: Planned · Not started
   notes: https://github.com/koredebishi/reading-notes/blob/main/books/practical-mlops.md
-- slug: programming-massively-parallel-processors
-  group: Scientific computing & numerical methods
-  title: Programming Massively Parallel Processors (4th ed.)
-  authors: Wen-mei W. Hwu, David B. Kirk & Izzat El Hajj
-  publisher: Morgan Kaufmann
-  chapters: 23
-  status: January priority · Not started
-  notes: https://github.com/koredebishi/reading-notes/blob/main/books/programming-massively-parallel-processors.md
-- slug: mathematics-for-machine-learning
-  group: Scientific computing & numerical methods
-  title: Mathematics for Machine Learning
-  authors: Marc Peter Deisenroth, A. Aldo Faisal & Cheng Soon Ong
-  publisher: Cambridge University Press
-  chapters: 12
-  status: January priority · Not started
-  notes: https://github.com/koredebishi/reading-notes/blob/main/books/mathematics-for-machine-learning.md
+  blurb: Deploying, monitoring and automating models in production.
 - slug: designing-data-intensive-applications
   group: Systems & data infrastructure
   title: Designing Data-Intensive Applications
@@ -55,6 +61,7 @@
   chapters: 12
   status: Planned · Not started
   notes: https://github.com/koredebishi/reading-notes/blob/main/books/designing-data-intensive-applications.md
+  blurb: Reliability, scalability and consistency in data systems.
 - slug: system-design-interview
   group: Systems & data infrastructure
   title: 'System Design Interview: An Insider''s Guide (2nd ed.)'
@@ -63,3 +70,4 @@
   chapters: 16
   status: Planned · Not started
   notes: https://github.com/koredebishi/reading-notes/blob/main/books/system-design-interview.md
+  blurb: A step-by-step framework for large-scale system design.
