@@ -62,12 +62,8 @@ exclude:
   - html_source_file/
   - index.md.backup
   - research.md.old.back
-  - KoredeCV/test.md
-  - KoredeCV/breakout3_slides.tex
-  - KoredeCV/CandidacyText.pdf
-  - KoredeCV/2026_annsim_paper.zip
-  - KoredeCV/korede_bishi_cv.tex
-  - KoredeCV/TML_Final_Project_Report.zip
-  - KoredeCV/AI_CDSS_PROJECT_8000_ORIGINAL.zip
-  - "KoredeCV/Korede Bishi resume New.docx"
-  - "KoredeCV/Korede resume.docx"
+  # Keep legacy research materials and draft workspaces out of the public site build.
+  - KoredeCV/
+  - "Build Knowledge System/"
+  - images/dissertation-architecture.svg
+  - images/dissertation-architecture-old-depre.svg
