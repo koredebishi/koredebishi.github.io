@@ -1,0 +1,65 @@
+- slug: ai-engineering
+  group: AI engineering & LLMs
+  title: 'AI Engineering: Building Applications with Foundation Models'
+  authors: Chip Huyen
+  publisher: O'Reilly
+  chapters: 10
+  status: January priority · Not started
+  notes: https://github.com/koredebishi/reading-notes/blob/main/books/ai-engineering.md
+- slug: build-a-reasoning-model
+  group: AI engineering & LLMs
+  title: Build a Reasoning Model (From Scratch)
+  authors: Sebastian Raschka
+  publisher: Manning
+  chapters: 8
+  status: January priority · Not started
+  notes: https://github.com/koredebishi/reading-notes/blob/main/books/build-a-reasoning-model.md
+- slug: build-a-large-language-model
+  title: Build a Large Language Model (From Scratch)
+  authors: Sebastian Raschka
+  publisher: Manning
+  chapters: 7
+  notes: https://github.com/koredebishi/reading-notes/blob/main/books/build-a-large-language-model.md
+  cover_url: https://sebastianraschka.com/images/LLMs-from-scratch-images/cover.jpg?123
+  group: AI engineering & LLMs
+  status: Planned · Not started
+- slug: practical-mlops
+  group: AI engineering & LLMs
+  title: 'Practical MLOps: Operationalizing Machine Learning Models'
+  authors: Noah Gift & Alfredo Deza
+  publisher: O'Reilly
+  chapters: 12
+  status: Planned · Not started
+  notes: https://github.com/koredebishi/reading-notes/blob/main/books/practical-mlops.md
+- slug: programming-massively-parallel-processors
+  group: Scientific computing & numerical methods
+  title: Programming Massively Parallel Processors (4th ed.)
+  authors: Wen-mei W. Hwu, David B. Kirk & Izzat El Hajj
+  publisher: Morgan Kaufmann
+  chapters: 23
+  status: January priority · Not started
+  notes: https://github.com/koredebishi/reading-notes/blob/main/books/programming-massively-parallel-processors.md
+- slug: mathematics-for-machine-learning
+  group: Scientific computing & numerical methods
+  title: Mathematics for Machine Learning
+  authors: Marc Peter Deisenroth, A. Aldo Faisal & Cheng Soon Ong
+  publisher: Cambridge University Press
+  chapters: 12
+  status: January priority · Not started
+  notes: https://github.com/koredebishi/reading-notes/blob/main/books/mathematics-for-machine-learning.md
+- slug: designing-data-intensive-applications
+  group: Systems & data infrastructure
+  title: Designing Data-Intensive Applications
+  authors: Martin Kleppmann
+  publisher: O'Reilly
+  chapters: 12
+  status: Planned · Not started
+  notes: https://github.com/koredebishi/reading-notes/blob/main/books/designing-data-intensive-applications.md
+- slug: system-design-interview
+  group: Systems & data infrastructure
+  title: 'System Design Interview: An Insider''s Guide (2nd ed.)'
+  authors: Alex Xu
+  publisher: ''
+  chapters: 16
+  status: Planned · Not started
+  notes: https://github.com/koredebishi/reading-notes/blob/main/books/system-design-interview.md
