@@ -80,10 +80,16 @@
     {% endif %}
   </head>
   <body>
-    {% include site-nav.html %}
-    <main id="site-content" class="site-shell {% if page.url == '/' %}home-content{% elsif page.wide %}wide-content{% else %}article-content{% endif %}" tabindex="-1">
+    <a class="skip-link" href="#site-content">Skip to content</a>
+    <div class="site-shell site-frame">
+      {% include site-profile.html %}
+      <div class="site-column">
+        {% include site-nav.html %}
+    <main id="site-content" class="{% if page.url == '/' %}home-content{% elsif page.wide %}wide-content{% else %}article-content{% endif %}" tabindex="-1">
       {{ content }}
     </main>
+      </div>
+    </div>
     {% include site-footer.html %}
   </body>
 </html>

@@ -1,15 +1,11 @@
-<a class="skip-link" href="#site-content">Skip to content</a>
 <header class="site-header">
-  <div class="site-shell nav-shell">
-    <a class="site-brand" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
-    <nav class="site-nav" aria-label="Main navigation">
-      <a href="{{ '/research/' | relative_url }}"{% if page.url == '/research/' %} aria-current="page"{% endif %}>Research</a>
-      <a href="{{ '/publications/' | relative_url }}"{% if page.url == '/publications/' %} aria-current="page"{% endif %}>Publications</a>
-      <a href="{{ '/projects/' | relative_url }}"{% if page.url == '/projects/' %} aria-current="page"{% endif %}>Projects</a>
-      <a href="{{ '/paper-notes/' | relative_url }}"{% if page.url == '/paper-notes/' %} aria-current="page"{% endif %}>Writing</a>
-      <a href="{{ '/teaching/' | relative_url }}"{% if page.url == '/teaching/' %} aria-current="page"{% endif %}>Teaching</a>
-      <a href="{{ '/about.html' | relative_url }}"{% if page.url == '/about.html' %} aria-current="page"{% endif %}>About</a>
-      <a href="{{ site.cv_link | relative_url }}">CV</a>
-    </nav>
-  </div>
+  <nav class="site-nav" aria-label="Main navigation">
+    <a href="{{ '/' | relative_url }}"{% if page.url == '/' or page.url == '/index.html' %} aria-current="page"{% endif %}>Home</a>
+    <a href="{{ '/research/' | relative_url }}"{% if page.url == '/research/' %} aria-current="page"{% endif %}>Research</a>
+    <a href="{{ '/publications/' | relative_url }}"{% if page.url == '/publications/' %} aria-current="page"{% endif %}>Publications</a>
+    <a href="{{ '/projects/' | relative_url }}"{% if page.url == '/projects/' or page.url contains '/demos/' %} aria-current="page"{% endif %}>Projects</a>
+    <a href="{{ '/paper-notes/' | relative_url }}"{% if page.url == '/paper-notes/' %} aria-current="page"{% endif %}>Writing</a>
+    <a href="{{ '/teaching/' | relative_url }}"{% if page.url == '/teaching/' %} aria-current="page"{% endif %}>Teaching</a>
+    <a href="{{ '/about.html' | relative_url }}"{% if page.url == '/about.html' %} aria-current="page"{% endif %}>About</a>
+  </nav>
 </header>

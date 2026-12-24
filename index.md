@@ -5,19 +5,10 @@ description: "Korede R. Bishi, a computer science Ph.D. candidate at the Univers
 
 <div class="home-hero">
   <div class="hero-copy">
-    <p class="eyebrow">Ph.D. Candidate in Computer Science · University of Georgia</p>
     <h1>Building and evaluating reliable computational systems.</h1>
     <p class="lead">I work at the intersection of machine learning, modeling and simulation, and data science. My research focuses on how computational models behave, fail and perform in real-world settings.</p>
     <p>I am part of the Modeling, Simulation &amp; Analytics Lab (MSAL), advised by <a href="https://openreview.net/profile?id=~John_A._Miller1">Dr. John A. Miller</a>.</p>
-    <nav class="resource-links" aria-label="Professional profiles">
-      <a href="{{ site.cv_link | relative_url }}">Academic CV</a>
-      <a href="{{ site.google_scholar }}">Google Scholar</a>
-      <a href="{{ site.github_link }}">GitHub</a>
-      <a href="{{ site.linkedin }}">LinkedIn</a>
-      <a href="mailto:{{ site.email }}">Email</a>
-    </nav>
   </div>
-  <img class="profile-photo" src="{{ '/images/profile.jpeg' | relative_url }}" alt="Korede R. Bishi" width="200" height="200">
 </div>
 
 <section class="home-section" aria-labelledby="selected-work">
