@@ -8,7 +8,7 @@ description: "Research on microscopic traffic simulation, verification and valid
 
   <header class="article-header">
     <h1>Research</h1>
-    <p>Modeling, Simulation &amp; Analytics Lab (MSAL) · Advisor: <a href="https://openreview.net/profile?id=~John_A._Miller1">Dr. John A. Miller</a></p>
+    <p>Modeling, Simulation &amp; Analytics Lab (MSAL) · Advisor: <a href="https://www.computing.uga.edu/directory/people/john-miller">Dr. John A. Miller</a></p>
   </header>
 
   <section>

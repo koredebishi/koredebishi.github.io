@@ -4,17 +4,16 @@ permalink: /llms.txt
 ---
 # Korede R. Bishi
 
-Korede R. Bishi is a Computer Science Ph.D. candidate at the University of Georgia. His research focuses on reliable machine learning, modeling and simulation, time-series forecasting, anomaly detection, verification and validation, and applied data science.
+Korede R. Bishi is a Computer Science Ph.D. candidate at the University of Georgia researching AI engineering, AI evaluation and verification, software and systems engineering, reliable machine learning, modeling and simulation, time-series analysis, and applied data science. He also has approximately nine years of prior industry experience in logistics, distribution, and operations management.
 
 ## Primary pages
 
-- Homepage: {{ '/' | absolute_url }}
+- Homepage and biography: {{ '/' | absolute_url }}
 - Research: {{ '/research/' | absolute_url }}
 - Publications: {{ '/publications/' | absolute_url }}
 - Projects: {{ '/projects/' | absolute_url }}
 - Writing: {{ '/paper-notes/' | absolute_url }}
 - Teaching: {{ '/teaching/' | absolute_url }}
-- About: {{ '/about.html' | absolute_url }}
 
 ## Research profiles
 

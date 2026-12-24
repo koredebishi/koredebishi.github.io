@@ -1,7 +1,7 @@
 ---
 layout: homepage
 author_profile: true
-description: "Korede R. Bishi researches AI engineering, AI evaluation and verification, software and systems engineering, and applied data science at the University of Georgia."
+description: "Korede R. Bishi is a UGA Computer Science Ph.D. candidate researching AI engineering, AI evaluation, reliable computational systems, and applied data science."
 ---
 
 # About Me

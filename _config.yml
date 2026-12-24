@@ -8,8 +8,8 @@ lang: en-US
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: Korede R. Bishi, applied machine learning, data science, modeling and simulation, discrete-event simulation, time-series forecasting, distribution shift, anomaly detection, verification and validation, scientific computing
-description: Korede R. Bishi is a computer science Ph.D. candidate at the University of Georgia researching reliable machine learning, modeling and simulation, time-series analysis, and applied data science.
+keywords: Korede R. Bishi, University of Georgia, AI engineering, AI evaluation, AI verification, software engineering, systems engineering, machine learning, applied data science, modeling and simulation, discrete-event simulation, time-series forecasting, anomaly detection, distribution shift, scientific computing, verification and validation
+description: Korede R. Bishi is a UGA Computer Science Ph.D. candidate researching AI engineering, AI evaluation, reliable computational systems, and applied data science.
 url: https://koredebishi.github.io
 baseurl: ""
 
