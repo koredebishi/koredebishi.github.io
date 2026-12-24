@@ -139,3 +139,13 @@ th,td { text-align: left; padding: .5rem .75rem; border-bottom: 1px solid var(--
 @media print { .site-header, .site-footer, .skip-link, .profile-panel { display: none; } .site-shell { width: 100%; padding: 0; } .site-frame { display: block; } body { background: white; color: black; } }
 
 .code-copy-status { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Reading shelves */
+.bookshelf-group { margin-block: 1.5rem 2rem; }
+.bookshelf { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 1rem; }
+.bookshelf .book { margin: 0; min-width: 0; }
+.book-cover { display: block; }
+.book-cover img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: contain; object-position: bottom center; }
+.book-title { margin: .5rem 0 .2rem; line-height: 1.35; font-weight: 600; font-size: .9rem; }
+.bookshelf .meta { font-size: .78rem; margin: .2rem 0; line-height: 1.4; }
+@media (max-width: 600px) { .bookshelf { grid-template-columns: repeat(2,minmax(0,1fr)); } }
