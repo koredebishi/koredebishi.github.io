@@ -43,7 +43,7 @@ figcaption, .meta, .eyebrow, .resource-links, .site-footer, .paper-summary-meta,
 .profile-links a { display: inline-flex; align-items: center; min-height: 2rem; }
 .profile-email { font: 400 .83rem/1.5 var(--ui-font); margin: .8rem 0 0; overflow-wrap: anywhere; }
 .site-header { border-bottom: 1px solid var(--rule); padding-block: .05rem .7rem; }
-.site-nav { display: flex; justify-content: flex-end; align-items: center; gap: .25rem 1rem; flex-wrap: wrap; font: 500 .92rem/1.4 var(--heading-font); }
+.site-nav { display: flex; justify-content: flex-end; align-items: center; gap: .25rem 1rem; flex-wrap: wrap; font: 500 1.05rem/1.4 var(--heading-font); }
 .site-nav a { display: inline-flex; align-items: center; min-height: 2rem; color: var(--body); text-decoration: none; white-space: nowrap; }
 .site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--link); text-decoration: underline; text-underline-offset: .35em; }
 .skip-link { position: absolute; top: .5rem; left: .5rem; transform: translateY(-200%); z-index: 10; padding: .5rem 1rem; background: var(--canvas); }
