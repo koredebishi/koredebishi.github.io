@@ -1,83 +1,81 @@
 ---
 layout: homepage
-description: "Korede R. Bishi is a Computer Science Ph.D. candidate at the University of Georgia working on simulation validation, time-series foundation models, and reliable machine learning."
+description: "Korede R. Bishi, a computer science Ph.D. candidate at the University of Georgia, working on applied machine learning, modeling and simulation, and model evaluation."
 ---
 
-<main class="homepage-content">
-  <header class="page-header">
-    <h1>Korede R. Bishi</h1>
-    <p><strong>Ph.D. Candidate in Computer Science · University of Georgia</strong></p>
-    <p>Simulation &amp; Verification · Time-Series Foundation Models · Reliable Machine Learning</p>
-    <p><a href="/research/">Research</a> · <a href="/publications/">Publications</a> · <a href="/assets/files/curriculum_vitae.pdf">CV</a> · <a href="https://scholar.google.com/citations?user=qY9Vpm4AAAAJ&amp;hl=en">Google Scholar</a></p>
-  </header>
+<div class="home-hero">
+  <div class="hero-copy">
+    <p class="eyebrow">Ph.D. Candidate in Computer Science · University of Georgia</p>
+    <h1>Building and evaluating reliable computational systems.</h1>
+    <p class="lead">I work at the intersection of machine learning, modeling and simulation, and data science. My research focuses on how computational models behave, fail and perform in real-world settings.</p>
+    <p>I am part of the Modeling, Simulation &amp; Analytics Lab (MSAL), advised by <a href="https://openreview.net/profile?id=~John_A._Miller1">Dr. John A. Miller</a>.</p>
+    <nav class="resource-links" aria-label="Professional profiles">
+      <a href="{{ site.cv_link | relative_url }}">Academic CV</a>
+      <a href="{{ site.google_scholar }}">Google Scholar</a>
+      <a href="{{ site.github_link }}">GitHub</a>
+      <a href="{{ site.linkedin }}">LinkedIn</a>
+      <a href="mailto:{{ site.email }}">Email</a>
+    </nav>
+  </div>
+  <img class="profile-photo" src="{{ '/images/profile.jpeg' | relative_url }}" alt="Korede R. Bishi" width="200" height="200">
+</div>
 
-  <section class="about-section">
-    <h2>About</h2>
-    <p>I am a Ph.D. candidate in Computer Science at the University of Georgia and a researcher in the Modeling, Simulation &amp; Analytics Lab (MSAL), advised by <a href="https://openreview.net/profile?id=~John_A._Miller1">Dr. John A. Miller</a>.</p>
-    <p>My research examines how computational models can be evaluated and trusted in real-world settings. I work across microscopic traffic simulation, empirical validation and verification, time-series forecasting, and machine learning under distribution shift. My work combines simulation systems, experimental evaluation, and data-driven modeling.</p>
-  </section>
+<section class="home-section" aria-labelledby="selected-work">
+  <div class="section-heading">
+    <h2 id="selected-work">Selected work</h2>
+    <a href="{{ '/publications/' | relative_url }}">All publications →</a>
+  </div>
+  {% assign annsim = site.data.publications.main | where: "anchor", "pub-annsim" | first %}
+  <article class="work-item">
+    <p class="eyebrow">Modeling &amp; simulation</p>
+    <h3><a href="{{ annsim.page | relative_url }}">{{ annsim.title | escape }}</a></h3>
+    <p>Lane-level validation exposed traffic dynamics hidden by corridor averages. Empirically parameterized arrivals reduced flow-prediction error by approximately 28% compared with Poisson arrivals.</p>
+    <p class="meta">{{ annsim.award | escape }}</p>
+    <div class="resource-links"><a href="{{ annsim.page | relative_url }}">Paper details</a><a href="{{ annsim.pdf | relative_url }}">PDF</a><a href="{{ annsim.bibtex | relative_url }}">BibTeX</a><a href="{{ '/projects/#traffic' | relative_url }}">Project</a></div>
+  </article>
+  {% assign bigdata = site.data.publications.main | where: "anchor", "pub-bigdata" | first %}
+  <article class="work-item">
+    <p class="eyebrow">Machine learning &amp; model evaluation</p>
+    <h3><a href="{{ bigdata.page | relative_url }}">{{ bigdata.title | escape }}</a></h3>
+    <p>Experiments across nine traffic regime shifts reveal that measured distribution shift severity does not reliably predict degradation for instance-normalized forecasting models.</p>
+    <p class="meta">IEEE BigData 2026 · Accepted; proceedings publication pending</p>
+    <div class="resource-links"><a href="{{ bigdata.page | relative_url }}">Paper details</a><a href="{{ bigdata.arxiv }}">arXiv</a><a href="{{ bigdata.code }}">Code &amp; results</a></div>
+  </article>
+  <article class="work-item">
+    <p class="eyebrow">Applied AI &amp; scientific data</p>
+    <h3><a href="{{ '/projects/#telemetry' | relative_url }}">Spacecraft telemetry and anomaly detection</a></h3>
+    <p>Evaluating time-series foundation models, forecasting baselines and monitoring signals to understand failure modes in spacecraft telemetry.</p>
+    <p class="meta">IEEE RISC 2026 · Accepted</p>
+    <div class="resource-links"><a href="{{ '/research/' | relative_url }}">Research overview</a><a href="{{ '/publications/#pub-risc' | relative_url }}">Publication</a></div>
+  </article>
+</section>
 
-  <section class="research-interests-section">
-    <h2>Research Interests</h2>
+<div class="home-section content-grid">
+  <section>
+    <div class="section-heading"><h2>Research areas</h2><a href="{{ '/research/' | relative_url }}">Explore →</a></div>
     <ul>
-      <li><strong>Simulation, verification, and validation:</strong> lane-level evaluation, calibration, model fidelity, and simulation-based experimentation.</li>
-      <li><strong>Time-series foundation models:</strong> forecasting, model monitoring, and reliability under changing data distributions.</li>
-      <li><strong>Robust machine learning:</strong> graph neural networks, sensor corruption, anomaly detection, and selective prediction.</li>
-      <li><strong>AI-assisted scientific workflows:</strong> reproducible experiments and evaluation of agent-generated simulation artifacts.</li>
+      <li>Machine learning and model evaluation</li>
+      <li>Modeling and simulation</li>
+      <li>Time-series forecasting and anomaly detection</li>
+      <li>Verification and validation</li>
     </ul>
   </section>
+  <section>
+    <div class="section-heading"><h2>Applications</h2></div>
+    <ul>
+      <li>Transportation and mobility</li>
+      <li>Aerospace telemetry</li>
+      <li>Computational biology</li>
+      <li>Scientific computing</li>
+    </ul>
+  </section>
+</div>
 
-<!-- Interactive research visualization: illustrative, not PeMS or ScalaTion output -->
-<section class="traffic-visualization-section" aria-labelledby="traffic-visualization-heading">
-  <h2 id="traffic-visualization-heading">Interactive Research Visualization</h2>
-  <p>An illustrative view of a four-lane freeway with virtual detector stations. Explore how traffic density and playback speed affect the scene.</p>
-  <div id="traffic-demo" class="traffic-demo">
-    <div class="traffic-demo__top">
-      <h3>Microscopic Traffic Visualization</h3>
-      <p>Four lanes · Three virtual detector stations · Adjustable traffic</p>
-    </div>
-    <div class="traffic-demo__scene" data-traffic-viewport role="img" aria-label="Animated three-dimensional view of vehicles moving along a four-lane freeway with three virtual detector stations">
-      <div class="traffic-demo__status" data-traffic-status aria-live="off">Loading visualization…</div>
-    </div>
-    <div class="traffic-demo__controls">
-      <label>Traffic density <input type="range" min="15" max="100" step="5" value="55" data-traffic-density aria-label="Traffic density"><output data-density-output>55%</output></label>
-      <label>Playback speed <input type="range" min="0.2" max="3" step="0.2" value="1" data-traffic-speed aria-label="Playback speed"><output data-speed-output>1.0×</output></label>
-      <button type="button" data-traffic-pause aria-pressed="false">Pause</button>
-    </div>
-    <p class="traffic-demo__note">Illustrative animation only. Vehicle behavior and detector locations are not calibrated against PeMS observations or generated from ScalaTion.</p>
+<section class="home-section">
+  <div class="section-heading"><h2>Software and demonstrations</h2><a href="{{ '/projects/' | relative_url }}">All projects →</a></div>
+  <div class="work-item">
+    <h3><a href="https://github.com/scalation/scalation_2.0">ScalaTion 2.0</a></h3>
+    <p>Contributions to process-interaction simulation, traffic modeling and empirical evaluation.</p>
+    <div class="resource-links"><a href="{{ '/demos/' | relative_url }}">Interactive simulation demos</a><a href="https://github.com/scalation/scalation_2.0">Source repository</a></div>
   </div>
 </section>
-<link rel="stylesheet" href="{{ '/assets/css/traffic-visualization.css' | relative_url }}">
-<script type="module" src="{{ '/assets/js/traffic-visualization.js' | relative_url }}"></script>
-
-  <section class="publications-section">
-    <h2>Selected Publications</h2>
-    <ol>
-      {% assign bigdata = site.data.publications.main | where: "anchor", "pub-bigdata" | first %}
-      <li>{{ bigdata.authors }}. <a href="{{ bigdata.page | relative_url }}">{{ bigdata.title }}</a>. IEEE BigData {{ bigdata.year }}. <strong>Accepted; awaiting publication.</strong> <a href="{{ bigdata.arxiv }}">arXiv preprint</a> · <a href="{{ bigdata.pdf | relative_url }}">PDF</a></li>
-      <li><strong>Korede R. Bishi</strong>, Dominic Okonkwo, Adetayo O. Okunoye. <em>Does Drift Severity Predict Forecaster Risk in Spacecraft Telemetry?</em> IEEE RISC 2026. <strong>Accepted.</strong></li>
-      <li>IA Adetayo Okunoye, Dominic Okonkwo, <strong>Korede R. Bishi</strong>. <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=qY9Vpm4AAAAJ&amp;citation_for_view=qY9Vpm4AAAAJ:d1gkVwhDpl0C">GlycoLLM: Selective Classification of WURCS-Encoded Glycan Structures under Distribution Shift</a>. SPIE Optics + Photonics, 2026.</li>
-      <li>AO Okunoye, MD Hodgson, <strong>KR Bishi</strong>, IB Arpinar. <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=qY9Vpm4AAAAJ&amp;citation_for_view=qY9Vpm4AAAAJ:u5HHmVD_uO8C">RC-GNN: Robust Causal Graph Neural Networks under Compound Sensor Corruptions</a>. Machine Learning from Challenging Data, 2026.</li>
-      {% assign annsim = site.data.publications.main | where: "anchor", "pub-annsim" | first %}
-      <li>{{ annsim.authors }}. <a href="{{ annsim.page | relative_url }}">{{ annsim.title }}</a>. ANNSIM {{ annsim.year }}. <strong>{{ annsim.notes }}</strong>. <a href="{{ annsim.pdf | relative_url }}">PDF</a> · <a href="{{ annsim.bibtex | relative_url }}">BibTeX</a></li>
-    </ol>
-    <p><a href="/publications/">View all publications →</a></p>
-  </section>
-
-  <section class="projects-section">
-    <h2>Selected Research and Software</h2>
-    <ul>
-      <li><strong><a href="https://github.com/scalation/scalation_2.0">ScalaTion 2.0</a>:</strong> microscopic traffic simulation, lane-level validation, arrival-process modeling, and calibration experiments.</li>
-      <li><strong>Traffic forecasting under distribution shift:</strong> evaluation of foundation models and forecasting baselines under temporal and spatial changes.</li>
-      <li><strong>Spacecraft telemetry forecasting:</strong> assessment of whether distribution drift can identify high-error channels when forecasting models change.</li>
-    </ul>
-    <p><a href="/research/">Explore research →</a></p>
-  </section>
-
-  <section class="honors-section">
-    <h2>Recognition</h2>
-    <p><strong>Overall Best Paper Runner-Up</strong>, Annual Modeling and Simulation Conference (ANNSIM), 2026, for the lane-level microscopic freeway simulation validation paper.</p>
-  </section>
-
-  <div class="page-footer"><p>© 2026 Korede R. Bishi · University of Georgia</p></div>
-</main>

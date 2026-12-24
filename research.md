@@ -5,10 +5,9 @@ permalink: /research/
 description: "Research on microscopic traffic simulation, verification and validation, time-series foundation models, and robust machine learning by Korede R. Bishi."
 ---
 
-<main class="research-page-content">
-  <header class="page-header">
+
+  <header class="article-header">
     <h1>Research</h1>
-    <p><strong>Korede R. Bishi</strong> · Ph.D. Candidate, Computer Science · University of Georgia</p>
     <p>Modeling, Simulation &amp; Analytics Lab (MSAL) · Advisor: <a href="https://openreview.net/profile?id=~John_A._Miller1">Dr. John A. Miller</a></p>
   </header>
 
@@ -37,6 +36,3 @@ description: "Research on microscopic traffic simulation, verification and valid
     <h2>Publications and Software</h2>
     <p>See my <a href="/publications/">publication list</a>, <a href="https://scholar.google.com/citations?user=qY9Vpm4AAAAJ&amp;hl=en">Google Scholar profile</a>, and <a href="https://github.com/koredebishi">GitHub projects</a>.</p>
   </section>
-
-  <div class="page-footer"><p><a href="/">← Back to Homepage</a></p></div>
-</main>

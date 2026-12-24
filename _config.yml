@@ -8,8 +8,8 @@ lang: en-US
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: Korede R. Bishi, transportation artificial intelligence, resilient transportation, traffic modeling and simulation, microscopic traffic simulation, machine learning, big data, disaster resilience, lane-level validation, digital twins, PeMS
-description: Korede R. Bishi is a Computer Science Ph.D. candidate at the University of Georgia researching artificial intelligence, machine learning, and validated traffic simulation for resilient transportation systems.
+keywords: Korede R. Bishi, applied machine learning, data science, modeling and simulation, discrete-event simulation, time-series forecasting, distribution shift, anomaly detection, verification and validation, scientific computing
+description: Korede R. Bishi is a computer science Ph.D. candidate at the University of Georgia researching reliable machine learning, modeling and simulation, time-series analysis, and applied data science.
 url: https://koredebishi.github.io
 baseurl: ""
 
@@ -17,14 +17,14 @@ baseurl: ""
 # If you don't need one of them, you may delete the corresponding line.
 google_scholar: https://scholar.google.com/citations?user=qY9Vpm4AAAAJ&hl=en
 orcid: https://orcid.org/0009-0003-4123-4428
-cv_link: assets/files/curriculum_vitae.pdf
+cv_link: /assets/files/curriculum_vitae.pdf
 github_link: https://github.com/koredebishi
 linkedin: https://www.linkedin.com/in/koredebishi/
 twitter: https://twitter.com/raymonbash
 
 # Images (e.g., your profile picture and your website's favicon) 
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 
-avatar: /assets/img/avatar.png
+avatar: /images/profile.jpeg
 favicon: /assets/img/favicon.png
 favicon_dark: /assets/img/favicon-dark.png
 
