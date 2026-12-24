@@ -28,8 +28,9 @@ description: "Research on microscopic traffic simulation, verification and valid
   </section>
 
   <section>
-    <h2>AI-Assisted Simulation and Evaluation</h2>
-    <p>I am exploring how structured scenario specifications, formal validation, runtime checks, and reproducible experiment workflows can support the evaluation of AI-generated simulation artifacts. These are research directions, not claims of a deployed autonomous system.</p>
+    <h2>AI Engineering, Evaluation &amp; Verification</h2>
+    <p>My proposed dissertation framework, AutoTrafficSim, investigates tool-calling AI agents for scientific experimentation. I study how structured scenario specifications, formal validation, runtime invariant monitoring, statistical replication, and reproducible feedback workflows can support reliable evaluation of AI-generated simulation artifacts, with human oversight of scientific conclusions.</p>
+    {% include candidacy-talk.html %}
   </section>
 
   <section>
