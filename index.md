@@ -142,7 +142,7 @@ class Researcher:
 - [DeepLearning.AI — Neural Networks and Deep Learning](https://coursera.org/verify/1V8OP0C1JOPT)
 - [DeepLearning.AI — Improving Deep Neural Networks: Hyperparameter Tuning, Regularization and Optimization](https://coursera.org/verify/NANMU1733ILS)
 - [AWS Certified Cloud Practitioner](https://aws.amazon.com/certification/certified-cloud-practitioner/) (earned 2022).
-- [Certified in Logistics, Transportation and Distribution (CLTD)](https://www.ascm.org/cltd-certification), Association for Supply Chain Management (ASCM; earned 2022).
+- [Certified in Logistics, Transportation and Distribution (CLTD)](/assets/files/certifications/cltd-certificate.pdf), Association for Supply Chain Management (ASCM; earned 2022).
 
 ## Contact
 - [LinkedIn](https://www.linkedin.com/in/koredebishi/)
