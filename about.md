@@ -17,6 +17,23 @@ Beyond my doctoral research, I work on time-series foundation models, distributi
 
 I enjoy building software, investigating how systems behave, and designing experiments that establish not only whether a method works, but when, why, and under what conditions it fails.
 
+```python
+# AI can write code. The hard part is knowing
+# what to build, why it works, and when it fails.
+
+class Researcher:
+    def solve(self, problem):
+        system = design(problem)
+        implementation = engineer(system)
+
+        verify(implementation)
+        validate(implementation)
+        evaluate(implementation)
+        stress_test(implementation)
+
+        return implementation  # Until reality disagrees.
+```
+
 {% include candidacy-talk.html %}
 
 ## Academic background

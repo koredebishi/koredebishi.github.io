@@ -29,7 +29,7 @@ description: "Research on microscopic traffic simulation, verification and valid
 
   <section>
     <h2>AI Engineering, Evaluation &amp; Verification</h2>
-    <p>My proposed dissertation framework, AutoTrafficSim, investigates tool-calling AI agents for scientific experimentation. I study how structured scenario specifications, formal validation, runtime invariant monitoring, statistical replication, and reproducible feedback workflows can support reliable evaluation of AI-generated simulation artifacts, with human oversight of scientific conclusions.</p>
+    <p>My doctoral research explores agentic AI for scientific experimentation, with an emphasis on reliable computational systems, model evaluation, and scalable simulation.</p>
     {% include candidacy-talk.html %}
   </section>
 
