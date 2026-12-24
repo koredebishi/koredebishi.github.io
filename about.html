@@ -1,0 +1,18 @@
+---
+layout: null
+permalink: /about.html
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>About Me | {{ site.title | escape }}</title>
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="{{ '/' | absolute_url }}">
+  <script>window.location.replace({{ '/' | relative_url | jsonify }} + window.location.hash);</script>
+  <meta http-equiv="refresh" content="0; url={{ '/' | relative_url }}">
+</head>
+<body>
+  <p>My biography is now on the <a href="{{ '/' | relative_url }}">homepage</a>.</p>
+</body>
+</html>
