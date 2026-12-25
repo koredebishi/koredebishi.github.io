@@ -1,7 +1,7 @@
 <aside class="profile-panel" aria-label="Korede Bishi's profile and contacts">
   <a class="site-brand" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
   <img class="profile-photo" src="{{ site.avatar | relative_url }}" alt="Korede R. Bishi" width="200" height="200">
-  <p class="profile-position">Ph.D. Candidate in Computer Science<br><a href="{{ site.affiliation_link }}">{{ site.affiliation | escape }}</a></p>
+  <p class="profile-position">Ph.D. Candidate in Computer Science<br><a href="{{ site.school_link }}">{{ site.school | escape }}</a><br>{{ site.affiliation | escape }}</p>
   <nav class="profile-links" aria-label="Professional profiles">
     <a href="{{ site.cv_link | relative_url }}">Academic CV</a>
     <a href="{{ site.github_link }}">GitHub</a>

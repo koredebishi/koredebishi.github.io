@@ -1,16 +1,16 @@
 ---
 layout: homepage
 author_profile: true
-description: "Korede R. Bishi is a UGA Computer Science Ph.D. candidate researching AI engineering, AI evaluation, reliable computational systems, and applied data science."
+description: "Korede R. Bishi is a Ph.D. candidate in the School of Computing at the University of Georgia, researching modeling and simulation, machine learning evaluation, scientific computing, and agentic AI engineering."
 ---
 
 # About Me
 
-I am a Ph.D. candidate in Computer Science at the [University of Georgia](https://www.uga.edu/), working in the Modeling, Simulation & Analytics Lab under the supervision of [Dr. John A. Miller](https://www.computing.uga.edu/directory/people/john-miller).
+I am a Ph.D. candidate in Computer Science in the [School of Computing](https://www.computing.uga.edu/) at the University of Georgia, where I work in the Modeling, Simulation & Analytics Lab (MSAL) under the supervision of [Dr. John A. Miller](https://www.computing.uga.edu/directory/people/john-miller).
 
-My work spans **AI engineering, software and systems engineering, machine learning, and scientific computing**. I am particularly interested in how we build, evaluate, verify, and validate computational systems to ensure that they are reliable in real-world settings.
+My work lies at the intersection of **modeling and simulation, machine learning, scientific computing, and AI engineering**. I am particularly interested in the design, verification, validation, evaluation, and computational performance of systems operating under real-world conditions.
 
-My doctoral research investigates agentic AI for scientific experimentation, with an emphasis on autonomous experiment generation, runtime verification, model validation, and computational scalability. I use discrete-event traffic simulation as a research testbed for investigating these problems.
+My doctoral research focuses on reliable and scalable simulation systems, including the use of agentic AI for scientific experimentation, runtime verification, and model validation. I use discrete-event traffic simulation as a research testbed for investigating these problems.
 
 Beyond my doctoral research, I work on time-series foundation models, distribution shift, forecasting, anomaly detection, robust machine learning, and interdisciplinary applications of data science. My research has involved transportation systems, spacecraft telemetry, and computational biology.
 
@@ -68,7 +68,7 @@ class Researcher:
 {% include candidacy-talk.html %}
 
 ## Academic background
-- Ph.D. Candidate, Computer Science, University of Georgia (2022–present; admitted to candidacy in July 2026)
+- Ph.D. Candidate, Computer Science, School of Computing, University of Georgia (2022–present; admitted to candidacy in July 2026)
 - B.Sc. in Computer Science, University of Benin, Edo State, Nigeria (2007–2012)
 - Member, Modeling, Simulation & Analytics Lab (MSAL)
 - Advised by [Dr. John A. Miller](https://www.computing.uga.edu/directory/people/john-miller) ([Google Scholar](https://scholar.google.com/citations?user=K7j2Uk8AAAAJ&hl=en))
@@ -82,10 +82,11 @@ class Researcher:
 
 ## Research interests
 
-- **AI engineering:** agentic workflows, tool calling, foundation models, and AI-assisted experimentation.
-- **AI evaluation and verification:** runtime verification, model reliability, robustness, reproducibility, and distribution shift.
-- **Software and systems engineering:** discrete-event simulation, numerical methods, event scheduling, and computational efficiency.
-- **Applied data science:** time-series forecasting, anomaly detection, statistical modeling, and interdisciplinary applications.
+- **AI engineering:** agentic AI, automated scientific experimentation, and reliable AI systems.
+- **AI evaluation and verification:** model reliability, robustness, distribution shift, and reproducibility.
+- **Modeling and simulation:** discrete-event simulation, hybrid simulation, empirical calibration, and validation.
+- **Scientific computing:** numerical methods, computational efficiency, and scalability.
+- **Machine learning and applied data science:** foundation models, forecasting, anomaly detection, and interdisciplinary applications.
 
 <div class="home-section content-grid">
   <section>
